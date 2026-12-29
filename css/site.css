@@ -67,9 +67,11 @@
   --header-height: 76px;
 }
 
-/* The same day after dark. Only the palette changes, so new styles should use the
+/* The same day after dark, on phones only (upright, then sideways). Computers and
+   tablets always get the light site. Only the palette changes, so new styles should use the
    names above. The sentence tool, home close and footer are dark in both. */
-@media screen and (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) and (pointer: coarse) and (max-width: 720px),
+  screen and (prefers-color-scheme: dark) and (pointer: coarse) and (max-height: 500px) {
   :root {
     color-scheme: dark;
     --paper: #12191b;
